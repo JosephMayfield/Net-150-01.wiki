@@ -5,3 +5,7 @@ Labs
 Tech Journal (Commands and Notes)
 * [Notes, Commands, Etc](https://github.com/JosephMayfield/Net-150-01/wiki/Notes,-Command,-Etc)
 
+## Week 2
+Labs
+* [Week 2 Labs](https://github.com/JosephMayfield/Net-150-01/wiki/Week-2/_edit) 
+
