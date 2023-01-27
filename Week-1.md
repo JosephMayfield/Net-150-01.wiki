@@ -1,5 +1,5 @@
 # Introduction
-In class today we set up our virtual machines and did some IP pinging and tested, the simple network connectivity using common command-line tools like ping, tracert, and nslookup.
+This week in class we set up our virtual machines and did some IP pinging and tested, the simple network connectivity using common command-line tools like ping, tracert, and nslookup.
 # Command Prompts
 ` ping ` 
 
