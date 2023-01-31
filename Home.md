@@ -10,5 +10,5 @@ Labs
 * [Week 2 Labs](https://github.com/JosephMayfield/Net-150-01/wiki/Week-2/_edit) 
 
 Tech Journal (Commands and Notes) 
-* [Notes, Commands, Etc](https://github.com/JosephMayfield/Net-150-01/wiki/_new?wiki%5Bname%5D=_Footer)
+* [Notes, Commands, Etc](https://github.com/JosephMayfield/Net-150-01/wiki/Notes,-Commands,-Etc)
 
