@@ -12,3 +12,5 @@ Labs
 Tech Journal (Commands and Notes) 
 * [Notes, Commands, Etc](https://github.com/JosephMayfield/Net-150-01/wiki/Notes,-Commands,-Etc)
 
+## Week 4
+
