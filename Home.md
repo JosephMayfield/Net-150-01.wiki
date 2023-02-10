@@ -13,4 +13,9 @@ Tech Journal (Commands and Notes)
 * [Notes, Commands, Etc](https://github.com/JosephMayfield/Net-150-01/wiki/Notes,-Commands,-Etc)
 
 ## Week 4
+* [Week 4 Lab 3-1 ARP Observation](https://github.com/JosephMayfield/Net-150-01/wiki/_new?wiki%5Bname%5D=_Footer)
+
+Tech Journal (Commands and Notes) 
+
+
 
