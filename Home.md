@@ -17,13 +17,14 @@ Tech Journal (Commands and Notes)
 
 Tech Journal (Commands and Notes) 
 
-## Week 5
 * [Notes, Commands, Etc](https://github.com/JosephMayfield/Net-150-01/wiki/Notes,-Commands,-Etc.)
 
 * [Week 4 LAB 3-2 - Exploring Broadcast Domains](https://github.com/JosephMayfield/Net-150-01/wiki/LAB-3-2---Exploring-Broadcast-Domains)
 
 Tech Journal (Commands and Notes) 
 * [Notes, Commands, Etc]( https://github.com/JosephMayfield/Net-150-01/wiki/Commands,-Notes,-Etc)
+
+## Week 5
 
 
 
