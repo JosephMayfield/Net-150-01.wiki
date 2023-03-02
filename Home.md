@@ -36,6 +36,7 @@ Tech Journal (Commands and Notes)
 
 ## Week 6 
 
+* [Lab 5-1 - Routing Lab](https://github.com/JosephMayfield/Net-150-01/wiki/Lab-5-1---Routing-Lab)
 
 
 
