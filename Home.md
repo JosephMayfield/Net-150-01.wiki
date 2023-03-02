@@ -30,7 +30,7 @@ Tech Journal (Commands and Notes)
 
 * [Lab 4-3 Simple 2-Network Packet Tracer Lab](https://github.com/JosephMayfield/Net-150-01/wiki/Lab-4-3-Simple-2-Network-Packet-Tracer-Lab)
 
-*[More Commands and Notes](https://github.com/JosephMayfield/Net-150-01/wiki/More-Notes-and-Commands)
+* [More Commands and Notes](https://github.com/JosephMayfield/Net-150-01/wiki/More-Notes-and-Commands)
 
 
 
