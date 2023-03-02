@@ -42,8 +42,12 @@ Ping server from laptop
 
 ![Ping server Laptop](https://user-images.githubusercontent.com/113706426/222550781-0070c248-7a43-42e9-98a1-1d3810932787.png)
 
-Screenshot of Details (Inbound or Outbound PDU) of a HTTP packet that includes the Source/Destination MAC, Source/Destination IP Address
+Screenshot of Details (Inbound or Outbound PDU) of a HTTP packet that includes the Source/Destination MAC, Source/Destination IP Address 
 
+![NCS](https://user-images.githubusercontent.com/113706426/222555987-d4fd77f7-b97e-4070-8302-b721a4bcdf2a.png)
+
+
+Screenshot of CNCS Router showing IP address on an Interface 
 ![inbound outbound](https://user-images.githubusercontent.com/113706426/222551099-6652dab8-0414-435f-a4c2-6ed42d19813f.png)
 
 # Tips/Tricks 
