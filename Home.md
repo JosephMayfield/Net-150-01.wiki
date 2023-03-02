@@ -26,6 +26,8 @@ Tech Journal (Commands and Notes)
 
 ## Week 5
 
+* [Lab 4-1 Observing ARP in Packet Tracer](https://github.com/JosephMayfield/Net-150-01/wiki/Lab-4-1-Observing-ARP-in-Packet-Tracer)
+
 * [Lab 4-2 - Simple Routing Lab](https://github.com/JosephMayfield/Net-150-01/wiki/Lab-4-2)
 
 * [Lab 4-3 Simple 2-Network Packet Tracer Lab](https://github.com/JosephMayfield/Net-150-01/wiki/Lab-4-3-Simple-2-Network-Packet-Tracer-Lab)
