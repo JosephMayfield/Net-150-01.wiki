@@ -38,7 +38,7 @@ Tech Journal (Commands and Notes)
 
 * [Lab 5-1 - Routing Lab](https://github.com/JosephMayfield/Net-150-01/wiki/Lab-5-1---Routing-Lab)
 
-[More Commands and Notes](https://github.com/JosephMayfield/Net-150-01/wiki/More-Notes-and-Commands)
+* [More Commands and Notes](https://github.com/JosephMayfield/Net-150-01/wiki/More-Notes-and-Commands)
 
 
 
