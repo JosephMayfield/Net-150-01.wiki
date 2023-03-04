@@ -40,5 +40,6 @@ Tech Journal (Commands and Notes)
 
 * [More Commands and Notes](https://github.com/JosephMayfield/Net-150-01/wiki/More-Notes-and-Commands)
 
+* [Lab 6-2 - Classful Subnetting](https://github.com/JosephMayfield/Net-150-01/wiki/Lab-6-2---Classful-Subnetting)
 
 
