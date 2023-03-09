@@ -44,4 +44,7 @@ Tech Journal (Commands and Notes)
 
 * [Lab 6-2 - Classful Subnetting](https://github.com/JosephMayfield/Net-150-01/wiki/Lab-6-2---Classful-Subnetting)
 
+## Midterm Mind Map 
+
+* [Mind Map For Midterm ](https://github.com/JosephMayfield/Net-150-01/wiki/Mind-Map)
 
