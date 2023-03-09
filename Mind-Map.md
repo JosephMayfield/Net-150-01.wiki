@@ -69,7 +69,7 @@ The data link layer establishes and terminates a connection between two physical
 
 The physical layer is responsible for the physical cable or wireless connection between network nodes. It defines the connector, the electrical cable, or wireless technology connecting the devices, and is responsible for the transmission of the raw data, which is simply a series of 0s and 1s while taking care of bit rate control.
 
-#Role of a "router"
+# Role of a "router"
 
 One or more packet-switched networks or subnetworks can be connected using a router. By sending data packets to their intended IP addresses, it manages traffic between different networks and permits several devices to share an Internet connection.
 
