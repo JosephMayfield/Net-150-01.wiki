@@ -50,6 +50,6 @@ Tech Journal (Commands and Notes)
 
 ## Week 12
 
-* [https://github.com/JosephMayfield/Net-150-01/wiki/Lab-11-1-:-VLANs-in-Packet-Tracer-Part-1](Lab 11 1 : VLANs in Packet Tracer Part 1)
+* [Lab 11 1 : VLANs in Packet Tracer Part 1](https://github.com/JosephMayfield/Net-150-01/wiki/Lab-11-1-:-VLANs-in-Packet-Tracer-Part-1)
 
 
