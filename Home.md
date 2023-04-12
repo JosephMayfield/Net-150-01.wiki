@@ -48,6 +48,8 @@ Tech Journal (Commands and Notes)
 
 * [Mind Map For Midterm ](https://github.com/JosephMayfield/Net-150-01/wiki/Mind-Map)
 
+## Week 10
+
 ## Week 12
 
 * [Lab 11 1 : VLANs in Packet Tracer Part 1](https://github.com/JosephMayfield/Net-150-01/wiki/Lab-11-1-:-VLANs-in-Packet-Tracer-Part-1)
