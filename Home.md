@@ -48,6 +48,8 @@ Tech Journal (Commands and Notes)
 
 * [Mind Map For Midterm ](https://github.com/JosephMayfield/Net-150-01/wiki/Mind-Map)
 
+## Week 8
+
 ## Week 10
 
 ## Week 12
