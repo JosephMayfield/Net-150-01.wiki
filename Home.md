@@ -50,6 +50,8 @@ Tech Journal (Commands and Notes)
 
 ## Week 8
 
+* [Lab 7-1 Deliverable 1, 2, and 3](https://github.com/JosephMayfield/Net-150-01/wiki/Lab-7-1--Deliverable-1,-2,-and-3)
+
 ## Week 10
 
 ## Week 12
